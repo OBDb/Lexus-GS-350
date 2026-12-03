@@ -1,0 +1,68 @@
+command_id: 7B0.7B8.2105
+test_cases:
+- expected_values:
+    GS350_DECEL: -3.35082
+    GS350_DECEL_2: 0.49906
+  response: |-
+    7B810096105688303C1
+    7B82100000F00000000
+- expected_values:
+    GS350_DECEL: -2.35271
+    GS350_DECEL_2: 2.35271
+  response: |-
+    7B8100961056F9003A7
+    7B82100FFF300000000
+- expected_values:
+    GS350_DECEL: -2.21012
+    GS350_DECEL_2: -1.212
+  response: |-
+    7B8100961057077046F
+    7B82100000000000000
+- expected_values:
+    GS350_DECEL: -1.49718
+    GS350_DECEL_2: 1.212
+  response: |-
+    7B810096105758802AA
+    7B82100FFDF00000000
+- expected_values:
+    GS350_DECEL: -1.49718
+    GS350_DECEL_2: 1.35459
+  response: |-
+    7B81009610575890400
+    7B82100001E00000000
+- expected_values:
+    GS350_DECEL: -1.35459
+    GS350_DECEL_2: -1.06941
+  response: |-
+    7B8100961057678087B
+    7B8211F000C00000000
+- expected_values:
+    GS350_DECEL: -1.212
+    GS350_DECEL_2: -3.636
+  response: |-
+    7B81009610577660792
+    7B8215001A000000000
+- expected_values:
+    GS350_DECEL: -0.64165
+    GS350_DECEL_2: -0.49906
+  response: |-
+    7B8100961057B7C08FF
+    7B82129001F00000000
+- expected_values:
+    GS350_DECEL: 1.06941
+    GS350_DECEL_2: -1.35459
+  response: |-
+    7B81009610587761736
+    7B821C801C600000000
+- expected_values:
+    GS350_DECEL: 2.49529
+    GS350_DECEL_2: 3.20824
+  response: |-
+    7B810096105919603AE
+    7B82100000100000000
+- expected_values:
+    GS350_DECEL: 4.20635
+    GS350_DECEL_2: -1.06941
+  response: |-
+    7B8100961059D78098F
+    7B8217E035C00000000

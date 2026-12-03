@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2182
+test_cases:
+- expected_values:
+    GS350_ATF_T_PAN: 18.125
+  response: 7E80461823A20
+- expected_values:
+    GS350_ATF_T_PAN: 20
+  response: 7E80461823C00
+- expected_values:
+    GS350_ATF_T_PAN: 26.875
+  response: 7E804618242E0
+- expected_values:
+    GS350_ATF_T_PAN: 94.375
+  response: '7E80461828660'

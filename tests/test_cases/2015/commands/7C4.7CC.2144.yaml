@@ -1,0 +1,10 @@
+command_id: 7C4.7CC.2144
+test_cases:
+- expected_values:
+    GS350_AIR_INLET_DAMPER_ACT: 110
+    GS350_AIR_INLET_DAMPER_TGT: 110
+  response: 7CC0661446E6E1102
+- expected_values:
+    GS350_AIR_INLET_DAMPER_ACT: 146
+    GS350_AIR_INLET_DAMPER_TGT: 146
+  response: 7CC06614492928D09

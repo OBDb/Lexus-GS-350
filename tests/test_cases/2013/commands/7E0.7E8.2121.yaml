@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2121
+test_cases:
+- expected_values:
+    GS350_CC_S: 0
+  response: 7E807612100007E00E0
+- expected_values:
+    GS350_CC_S: 0
+  response: 7E807612100007E80E0
+- expected_values:
+    GS350_CC_S: 0
+  response: '7E80761210000800000'
+- expected_values:
+    GS350_CC_S: 0
+  response: 7E807612100008180E0
+- expected_values:
+    GS350_CC_S: 0
+  response: 7E80761217C007E8000
