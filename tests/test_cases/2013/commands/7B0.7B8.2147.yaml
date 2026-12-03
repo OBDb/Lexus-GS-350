@@ -1,0 +1,106 @@
+command_id: 7B0.7B8.2147
+test_cases:
+- expected_values:
+    GS350_LAT_G: 0
+    GS350_LNG_G: 0
+    GS350_STEER_ANGLE: -18
+    GS350_YAW_RATE: 0
+  response: |-
+    7B8100961470000807F
+    7B8214C00EA00000000
+- expected_values:
+    GS350_LAT_G: 0
+    GS350_LNG_G: 0
+    GS350_STEER_ANGLE: -18
+    GS350_YAW_RATE: 0
+  response: |-
+    7B8100961470000807F
+    7B8214C00F600000000
+- expected_values:
+    GS350_LAT_G: 0
+    GS350_LNG_G: 0.02
+    GS350_STEER_ANGLE: -40.5
+    GS350_YAW_RATE: 0
+  response: |-
+    7B8100961470001807E
+    7B8216B000000000000
+- expected_values:
+    GS350_LAT_G: 0
+    GS350_LNG_G: 0.02
+    GS350_STEER_ANGLE: -1.6
+    GS350_YAW_RATE: 0
+  response: |-
+    7B8100961470001807F
+    7B821F0000200000000
+- expected_values:
+    GS350_LAT_G: 0
+    GS350_LNG_G: 0.02
+    GS350_STEER_ANGLE: -0.1
+    GS350_YAW_RATE: 0
+  response: |-
+    7B8100961470001807F
+    7B821FF000200000000
+- expected_values:
+    GS350_LAT_G: 0
+    GS350_LNG_G: 0.04
+    GS350_STEER_ANGLE: 1.3
+    GS350_YAW_RATE: 0
+  response: |-
+    7B81009614700028080
+    7B8210D000200000000
+- expected_values:
+    GS350_LAT_G: 0
+    GS350_LNG_G: -0.02
+    GS350_STEER_ANGLE: -3
+    GS350_YAW_RATE: -1
+  response: |-
+    7B81009614700FF7F7F
+    7B821E2000100000000
+- expected_values:
+    GS350_LAT_G: 0.02
+    GS350_LNG_G: 0.02
+    GS350_STEER_ANGLE: -125.7
+    GS350_YAW_RATE: -2
+  response: |-
+    7B81009614701017E7B
+    7B82117000100000000
+- expected_values:
+    GS350_LAT_G: 0.04
+    GS350_LNG_G: 0.02
+    GS350_STEER_ANGLE: 123.9
+    GS350_YAW_RATE: 10
+  response: |-
+    7B81009614702018A84
+    7B821D7000200000000
+- expected_values:
+    GS350_LAT_G: 0.04
+    GS350_LNG_G: -0.04
+    GS350_STEER_ANGLE: 304.5
+    GS350_YAW_RATE: 9
+  response: |-
+    7B81009614702FE898B
+    7B821E500FE00000000
+- expected_values:
+    GS350_LAT_G: -0.1
+    GS350_LNG_G: -0.06
+    GS350_STEER_ANGLE: -6
+    GS350_YAW_RATE: -2
+  response: |-
+    7B810096147FBFD7E7F
+    7B821C400FF00000000
+- expected_values:
+    GS350_LAT_G: -0.02
+    GS350_LNG_G: 0
+    GS350_STEER_ANGLE: -0.9
+    GS350_YAW_RATE: 0
+  response: |-
+    7B810096147FF00807F
+    7B821F7000100000000
+- expected_values:
+    GS350_LAT_G: -0.02
+    GS350_LNG_G: 0.04
+    GS350_STEER_ANGLE: -229.5
+    GS350_YAW_RATE: 0
+  response: |-
+    7B810096147FF028077
+    7B82109000000000000

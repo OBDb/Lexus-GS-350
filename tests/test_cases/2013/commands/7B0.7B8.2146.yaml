@@ -1,0 +1,51 @@
+command_id: 7B0.7B8.2146
+test_cases:
+- expected_values:
+    GS350_ZP_DEC: 0
+    GS350_ZP_DEC2: 0
+    GS350_ZP_YAW_RATE: 0
+  response: |-
+    7B81009614600008080
+    7B8210E1C0100000000
+- expected_values:
+    GS350_ZP_DEC: 0
+    GS350_ZP_DEC2: 0
+    GS350_ZP_YAW_RATE: 0
+  response: |-
+    7B81009614600008080
+    7B8210E1C0200000000
+- expected_values:
+    GS350_ZP_DEC: 0
+    GS350_ZP_DEC2: 0
+    GS350_ZP_YAW_RATE: 0
+  response: |-
+    7B81009614600008080
+    7B8210E1C0300000000
+- expected_values:
+    GS350_ZP_DEC: 0
+    GS350_ZP_DEC2: 0
+    GS350_ZP_YAW_RATE: 0
+  response: |-
+    7B81009614600008080
+    7B8210E1C0400000000
+- expected_values:
+    GS350_ZP_DEC: 0
+    GS350_ZP_DEC2: 0
+    GS350_ZP_YAW_RATE: 0
+  response: |-
+    7B81009614600008080
+    7B8210E1C0500000000
+- expected_values:
+    GS350_ZP_DEC: 0
+    GS350_ZP_DEC2: 0
+    GS350_ZP_YAW_RATE: 0
+  response: |-
+    7B81009614600008080
+    7B8210E1C0600000000
+- expected_values:
+    GS350_ZP_DEC: 0
+    GS350_ZP_DEC2: 0
+    GS350_ZP_YAW_RATE: 0
+  response: |-
+    7B81009614600008080
+    7B8210E1C0D00000000

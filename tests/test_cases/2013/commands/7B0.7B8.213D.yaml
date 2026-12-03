@@ -1,0 +1,9 @@
+command_id: 7B0.7B8.213D
+test_cases:
+- expected_values:
+    GS350_ABS_WARN: 0
+    GS350_BRAKE_WARN: 0
+    GS350_BUZZER: 0
+    GS350_ECB_WARN: 0
+    GS350_SLIP_WARN: 0
+  response: 7B805613D000000

@@ -1,0 +1,8 @@
+command_id: 7C0.7C8.2123
+test_cases:
+- expected_values:
+    GS350_ECT_7C0: 29
+  response: 7C80361233A
+- expected_values:
+    GS350_ECT_7C0: 92
+  response: 7C8036123B8

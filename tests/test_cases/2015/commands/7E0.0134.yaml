@@ -1,0 +1,30 @@
+command_id: 7E0.0134
+test_cases:
+- expected_values:
+    LAMBDA11_CURRENT: 0.81335
+    O2S11_CURRENT: -0.9375
+  response: 7E8064134681C7F10
+- expected_values:
+    LAMBDA11_CURRENT: 0.88278
+    O2S11_CURRENT: -0.30469
+  response: 7E806413470FF7FB2
+- expected_values:
+    LAMBDA11_CURRENT: 0.89062
+    O2S11_CURRENT: -0.27734
+  response: 7E806413472007FB9
+- expected_values:
+    LAMBDA11_CURRENT: 0.97986
+    O2S11_CURRENT: 0
+  response: 7E80641347D6C8000
+- expected_values:
+    LAMBDA11_CURRENT: 0.98727
+    O2S11_CURRENT: -0.00391
+  response: 7E80641347E5F7FFF
+- expected_values:
+    LAMBDA11_CURRENT: 1.23288
+    O2S11_CURRENT: 0.33984
+  response: 7E80641349DCF8057
+- expected_values:
+    LAMBDA11_CURRENT: 1.23288
+    O2S11_CURRENT: 1.14453
+  response: 7E80641349DCF8125

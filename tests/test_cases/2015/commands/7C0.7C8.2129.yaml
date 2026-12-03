@@ -1,0 +1,8 @@
+command_id: 7C0.7C8.2129
+test_cases:
+- expected_values:
+    GS350_FLI_VOL: 1.98151
+  response: 7C80361290F
+- expected_values:
+    GS350_FLI_VOL: 17.04095
+  response: 7C803612981

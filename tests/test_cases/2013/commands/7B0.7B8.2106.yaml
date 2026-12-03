@@ -1,0 +1,26 @@
+command_id: 7B0.7B8.2106
+test_cases:
+- expected_values:
+    GS350_YAW_RATE2: -15
+    GS350_YAW_RATE_7B0: -15
+  response: 7B806610671717B50
+- expected_values:
+    GS350_YAW_RATE2: -1
+    GS350_YAW_RATE_7B0: -1
+  response: 7B80661067F7F8000
+- expected_values:
+    GS350_YAW_RATE2: 0
+    GS350_YAW_RATE_7B0: 0
+  response: 7B806610680807718
+- expected_values:
+    GS350_YAW_RATE2: 0
+    GS350_YAW_RATE_7B0: 0
+  response: 7B8066106808087F8
+- expected_values:
+    GS350_YAW_RATE2: 5
+    GS350_YAW_RATE_7B0: 4
+  response: 7B806610684858D5C
+- expected_values:
+    GS350_YAW_RATE2: 20
+    GS350_YAW_RATE_7B0: 20
+  response: 7B806610694948DB6

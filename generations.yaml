@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Lexus_GS"
+
+generations:
+  - name: "Third Generation (S190)"
+    start_year: 2007
+    end_year: 2011
+    description: "Executive sedan with the 3.5 L 2GR-FSE V6, rear- or all-wheel drive."
+  - name: "Fourth Generation (L10)"
+    start_year: 2012
+    end_year: 2020
+    description: "Executive sedan on the N platform shared with the IS, with the 3.5 L 2GR-FSE V6 and an eight-speed automatic from 2016."

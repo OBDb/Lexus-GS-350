@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2128
+test_cases:
+- expected_values:
+    GS350_ODO_V3: 190206
+  response: 7E805612802E6FE
+- expected_values:
+    GS350_ODO_V3: 241265
+  response: 7E805612803AE71
+- expected_values:
+    GS350_ODO_V3: 321010
+  response: 7E805612804E5F2
+- expected_values:
+    GS350_ODO_V3: 321023
+  response: 7E805612804E5FF
+- expected_values:
+    GS350_ODO_V3: 321024
+  response: 7E805612804E600
+- expected_values:
+    GS350_ODO_V3: 324109
+  response: 7E805612804F20D
